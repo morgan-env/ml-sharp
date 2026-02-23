@@ -12,10 +12,10 @@ import torch
 import torch.nn.functional as F
 from torch import nn
 
-from sharp.models.decoders import UNetDecoder
-from sharp.models.encoders import UNetEncoder
 from sharp.utils import math as math_utils
 
+from .decoders import UNetDecoder
+from .encoders import UNetEncoder
 from .params import AlignmentParams
 
 

@@ -6,16 +6,15 @@ Copyright (C) 2025 Apple Inc. All Rights Reserved.
 
 from __future__ import annotations
 
-from sharp.models.monodepth import (
-    create_monodepth_adaptor,
-    create_monodepth_dpt,
-)
-
 from .alignment import create_alignment
 from .composer import GaussianComposer
 from .gaussian_decoder import create_gaussian_decoder
 from .heads import DirectPredictionHead
 from .initializer import create_initializer
+from .monodepth import (
+    create_monodepth_adaptor,
+    create_monodepth_dpt,
+)
 from .params import PredictorParams
 from .predictor import RGBGaussianPredictor
 
